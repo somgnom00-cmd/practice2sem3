@@ -1,0 +1,4 @@
+FROM python:3
+RUN apt-get update && apt-get install -y --no-install-recommends procps && rm -rf /var/lib/apt/lists/*
+ENTRYPOINT ["top", "-b"]
+CMD ["-n2"]
